@@ -36,7 +36,9 @@ Focus Ledger is a browser extension for personal time tracking. We are committed
 This extension is not directed to children under 13.
 
 ## Contact
-If you have privacy questions, contact: `eliskacz@foxmail.com`
+If you have privacy questions, contact:
+
+![Contact email](assets/contact-email.svg)
 
 ---
 
@@ -75,4 +77,6 @@ Focus Ledger 是一款个人时间追踪扩展。我们重视你的隐私。
 - YouTube 脚本（`*://*.youtube.com/*`）：识别播放状态，避免看视频时被误判为闲置。
 
 ### 联系方式
-隐私问题请联系：`eliskacz@foxmail.com`
+隐私问题请联系：
+
+![联系邮箱](assets/contact-email.svg)
